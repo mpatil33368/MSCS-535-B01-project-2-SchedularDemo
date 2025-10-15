@@ -1,0 +1,12 @@
+time 2: P1 ran 2 units
+time 4: P1 ran 2 units
+time 6: P2 ran 2 units
+time 8: P3 ran 2 units
+time 9: P1 ran 1 units
+time 11: P4 ran 2 units
+time 12: P2 ran 1 units
+time 14: P3 ran 2 units
+time 16: P4 ran 2 units
+time 18: P3 ran 2 units
+time 20: P4 ran 2 units
+time 22: P3 ran 2 units
